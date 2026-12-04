@@ -68,8 +68,8 @@ distributions {
 }
 
 dependencies {
-    assertionsImplementation "org.jspecify:jspecify:0.0.0-SNAPSHOT"
-    depsImplementation "org.jspecify:jspecify:0.0.0-SNAPSHOT"
+    assertionsImplementation "org.jspecify:jspecify:1.0.1"
+    depsImplementation "org.jspecify:jspecify:1.0.1"
 }
 
 // Make sure assertions compile.
